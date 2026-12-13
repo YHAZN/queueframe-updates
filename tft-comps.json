@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "updated": "2026-12-13T19:42:05Z",
+  "comps": [
+    {"id":"qf-frontman-ashe","set":19,"title":"Ashe Sera","tier":"","style":"2-Cost Reroll","difficulty":"","compSlug":"","displayIndex":900,
+     "source":"A Chinese guide: the board, stars, augments, unlock route and Ashe's first two items are the guide's; the other items are TFT Academy's recommended ones for those champions.",
+     "finalComp":[
+       {"apiName":"DA_Illaoi19","boardIndex":3,"items":["DA_GargoyleStoneplate","DA_ProtectorsVow","DA_SpiritVisage"],"stars":3},
+       {"apiName":"DA_Galio19","boardIndex":7,"items":[],"stars":2},
+       {"apiName":"DA_Renekton19","boardIndex":8,"items":[],"stars":3},
+       {"apiName":"DA_Braum19","boardIndex":11,"items":[],"stars":2},
+       {"apiName":"DA_Bard19","boardIndex":14,"items":[],"stars":2},
+       {"apiName":"TFT19_Maracas","boardIndex":15,"items":[],"stars":2},
+       {"apiName":"DA_Taric19","boardIndex":16,"items":[],"stars":2},
+       {"apiName":"DA_Ashe19","boardIndex":21,"items":["DA_GuinsoosRageblade","DA_LastWhisper","DA_KrakensFury"],"stars":3},
+       {"apiName":"DA_Seraphine19_Indie","boardIndex":22,"items":["DA_VoidStaff","DA_Morellonomicon","DA_SpearOfShojin"],"stars":3},
+       {"apiName":"DA_Nunu19","boardIndex":24,"items":[],"stars":1}],
+     "earlyComp":[
+       {"apiName":"DA_Taric19","items":[],"stars":2},
+       {"apiName":"DA_Renekton19","items":[],"stars":2},
+       {"apiName":"DA_Ashe19","items":["DA_GuinsoosRageblade"],"stars":2},
+       {"apiName":"DA_Seraphine19_Indie","items":[],"stars":2}],
+     "augments":["DA_SoloPlate","DA_MarksmanApprentice","DA_DeadlierBlades","DA_SpeedyDoubleKill"],
+     "augmentTypes":["ECON","ITEMS"],
+     "levelUp":{"stars":4,"health":45,"until":8,"adds":"Bard at 7, Galio at 8, Nunu at 9","rollDown":4},
+     "augmentsTip":"Plays for its economy: stay on level 6 and roll your interest until four units are 3-star, then level without waiting.",
+     "tips":[
+       {"stage":"Stage 2","tip":"Do not level early. Roll 4 times before the Stage 2 carousel to unlock Seraphine. Put two items on a Beach Pop unit to unlock Ashe."},
+       {"stage":"Stage 3","tip":"Level to 6 at 3-2, then roll your interest for Ashe 3, Illaoi 3, Seraphine 3 and Renekton 3 (or another low cost you hit)."},
+       {"stage":"Stage 4","tip":"Level as soon as four 3-stars are on the board, or when health runs low: Bard at 7, Galio at 8, Nunu at 9. Do not end the game on level 7 with gold left."}]},
+
+    {"id":"qf-renegade-qiyana","set":19,"title":"Renegade Qiyana","label":"Recent pick","tier":"","style":"2-Cost Reroll","difficulty":"","compSlug":"","displayIndex":890,
+     "source":"A Chinese guide for 19.1c: the board, stars, level route and Qiyana's items are the guide's; the other items and the augments are TFT Academy's for its Renegade Reroll comp, which plays the same eight units.",
+     "finalComp":[
+       {"apiName":"DA_Qiyana19","boardIndex":0,"items":["DA_HandOfJustice","DA_EdgeOfNight","DA_HandOfJustice"],"stars":3},
+       {"apiName":"DA_Gragas19","boardIndex":1,"items":["DA_GargoyleStoneplate","DA_SpiritVisage","DA_Crownguard"],"stars":3},
+       {"apiName":"DA_Ekko19","boardIndex":5,"items":[],"stars":2},
+       {"apiName":"DA_Graves19","boardIndex":7,"items":[],"stars":2},
+       {"apiName":"DA_Evelynn19","boardIndex":14,"items":["DA_JeweledGauntlet","DA_RabadonsDeathcap","DA_HandOfJustice"],"stars":3},
+       {"apiName":"DA_KSante19","boardIndex":20,"items":[],"stars":2},
+       {"apiName":"DA_Aurora19","boardIndex":21,"items":[],"stars":2},
+       {"apiName":"DA_Kennen19","boardIndex":27,"items":[],"stars":2}],
+     "earlyComp":[
+       {"apiName":"DA_Qiyana19","items":["DA_HandOfJustice"],"stars":2},
+       {"apiName":"DA_Lillia19","items":[],"stars":2},
+       {"apiName":"DA_Kennen19","items":[],"stars":2},
+       {"apiName":"DA_Evelynn19","items":[],"stars":2}],
+     "augments":["DA_CarveAPath","DA_MarksmanApprentice","DA_Swordsmith","DA_SwordOverflow","DA_TradeSector","DA_SoloPlate","DA_Renegade19_HighRolling","DA_19_RenegadeCrown"],
+     "augmentTypes":["ITEMS","ECON","COMBAT"],
+     "levelUp":{"stars":2,"health":45,"until":7,"adds":"Graves at 7","rollDown":4},
+     "augmentsTip":"Worth playing from a True Damage opener, a lot of early Qiyanas, or a Renegade augment. Qiyana needs her three items before anyone else gets one.",
+     "tips":[
+       {"stage":"Stage 2","tip":"Start Qiyana, Lillia and Kennen, add Evelynn at level 4 and Ekko at level 5. With a True Damage opener, lose on purpose first; with any other opener, win to keep your health."},
+       {"stage":"Stage 3","tip":"Level to 6 at 3-1 or 3-2: K'Sante in for Lillia, and Gragas. Stay on 6 and roll your interest for Qiyana 3 and Gragas 3."},
+       {"stage":"Stage 4","tip":"With both 3-star, level to 7 for Graves and keep rolling for Evelynn 3. After Evelynn 3 go to 8: Aurora for 4 Renegade, or Akali for True Damage. Cash out True Damage at 400 Bling or more."}]},
+
+    {"id":"qf-vayne-graves","set":19,"title":"Vayne Graves Duo","label":"Recent pick","tier":"","style":"4-Cost Fast 8","difficulty":"","compSlug":"","displayIndex":891,
+     "source":"A Chinese guide for 19.1c: the board with Twisted Fate at level 9, the level route, the unlock route and the carries' items are the guide's; Zac's items and the augments are TFT Academy's for its Vayne Graves comp.",
+     "finalComp":[
+       {"apiName":"DA_Zac19","boardIndex":1,"items":["DA_ProtectorsVow","DA_GargoyleStoneplate","DA_SunfireCape"],"stars":2},
+       {"apiName":"DA_Yorick19","boardIndex":6,"items":[],"stars":2},
+       {"apiName":"DA_Graves19","boardIndex":7,"items":["DA_HandOfJustice","DA_SteraksGage","DA_EdgeOfNight"],"stars":2},
+       {"apiName":"TFT19_Maracas","boardIndex":8,"items":[],"stars":2},
+       {"apiName":"DA_Pyke19","boardIndex":9,"items":[],"stars":2},
+       {"apiName":"DA_Olaf19","boardIndex":13,"items":[],"stars":2},
+       {"apiName":"DA_Vayne19","boardIndex":15,"items":["DA_GuinsoosRageblade","DA_KrakensFury","DA_LastWhisper"],"stars":2},
+       {"apiName":"DA_Taric19","boardIndex":16,"items":[],"stars":2},
+       {"apiName":"TFT19_Demonvision_InfernalIdol","boardIndex":20,"items":[],"stars":2},
+       {"apiName":"DA_TwistedFate19","boardIndex":21,"items":[],"stars":2},
+       {"apiName":"DA_Gnar19","boardIndex":27,"items":[],"stars":2}],
+     "earlyComp":[
+       {"apiName":"DA_Gnar19","items":["DA_GuinsoosRageblade"],"stars":2},
+       {"apiName":"DA_Olaf19","items":[],"stars":2},
+       {"apiName":"DA_Annie19","items":[],"stars":2},
+       {"apiName":"DA_Karthus19","items":[],"stars":2}],
+     "augments":["DA_GildedSteel","DA_BodyguardTraining","DA_Ascension","DA_FocusedFire","DA_CyberneticImplants_Gold","DA_ThatsThatEspresso","DA_BuriedTreasuresIII","DA_CheatCode"],
+     "augmentTypes":["ECON","ITEMS","COMBAT"],
+     "augmentsTip":"Worth playing from a Guinsoo's Rageblade on Gnar with a win streak, or with an economy augment. Two carries: Vayne's items first, then Graves'.",
+     "tips":[
+       {"stage":"Stage 2","tip":"Start Gnar, Olaf and Taric and win. At level 4 play Gnar, Olaf, Annie and Karthus; add Samira at 5 and Draven at 6 (3-1 or 3-2)."},
+       {"stage":"Stage 3","tip":"Level to 7 between 3-5 and 3-7 and unlock three units there: Zac with 5 different Beach Pop or Juggernaut units, Vayne with 5 star levels of Rock or Trickshot, Pyke by ending a fight on 85 gold or more."},
+       {"stage":"Stage 4","tip":"Level to 8 at 4-1 or 4-2 and roll for Zac 2, Vayne 2, Yorick 2 and Graves 2. With both lines 2-star, level to 9 for Twisted Fate, then look for Pyke 2 and Twisted Fate 2."}]}
+  ]
+}
