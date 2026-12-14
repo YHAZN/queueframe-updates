@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-13T19:42:05Z",
+  "updated": "2026-12-14T16:12:12Z",
   "comps": [
     {"id":"qf-frontman-ashe","set":19,"title":"Ashe Sera","tier":"","style":"2-Cost Reroll","difficulty":"","compSlug":"","displayIndex":900,
      "source":"A Chinese guide: the board, stars, augments, unlock route and Ashe's first two items are the guide's; the other items are TFT Academy's recommended ones for those champions.",
@@ -23,11 +23,47 @@
      "augments":["DA_SoloPlate","DA_MarksmanApprentice","DA_DeadlierBlades","DA_SpeedyDoubleKill"],
      "augmentTypes":["ECON","ITEMS"],
      "levelUp":{"stars":4,"health":45,"until":8,"adds":"Bard at 7, Galio at 8, Nunu at 9","rollDown":4},
+     "route":[
+       {"level":4,"units":["DA_Taric19","DA_Renekton19","DA_Ashe19","DA_Seraphine19_Indie"],"unlock":["DA_Seraphine19_Indie","DA_Ashe19"]},
+       {"level":6,"stage":"3-2","units":["DA_Illaoi19","DA_Renekton19","DA_Braum19","DA_Taric19","DA_Ashe19","DA_Seraphine19_Indie"]},
+       {"level":7,"when":"after four 3-stars","units":["DA_Illaoi19","DA_Renekton19","DA_Braum19","DA_Bard19","DA_Taric19","DA_Ashe19","DA_Seraphine19_Indie"]},
+       {"level":8,"units":["DA_Illaoi19","DA_Galio19","DA_Renekton19","DA_Braum19","DA_Bard19","DA_Taric19","DA_Ashe19","DA_Seraphine19_Indie"]},
+       {"level":9,"units":["DA_Illaoi19","DA_Galio19","DA_Renekton19","DA_Braum19","DA_Bard19","DA_Taric19","DA_Ashe19","DA_Seraphine19_Indie","DA_Nunu19"]}],
      "augmentsTip":"Plays for its economy: stay on level 6 and roll your interest until four units are 3-star, then level without waiting.",
      "tips":[
        {"stage":"Stage 2","tip":"Do not level early. Roll 4 times before the Stage 2 carousel to unlock Seraphine. Put two items on a Beach Pop unit to unlock Ashe."},
        {"stage":"Stage 3","tip":"Level to 6 at 3-2, then roll your interest for Ashe 3, Illaoi 3, Seraphine 3 and Renekton 3 (or another low cost you hit)."},
        {"stage":"Stage 4","tip":"Level as soon as four 3-stars are on the board, or when health runs low: Bard at 7, Galio at 8, Nunu at 9. Do not end the game on level 7 with gold left."}]},
+
+    {"id":"qf-zeri-fast-9","set":19,"title":"Zeri Fast 9","label":"Recent pick","tier":"","style":"Fast 9","difficulty":"","compSlug":"","displayIndex":889,
+     "source":"A Chinese guide for 19.1c (Zeri 95): the board, the level route, the early units and the four swaps at level 9 are the guide's. Its item icons were too small to read: the items and the augments are TFT Academy's for its Goth Baddie comp, which plays the same units with Vi where the guide's board has Rell (the guide's team code has Vi too).",
+     "finalComp":[
+       {"apiName":"DA_Rell19","boardIndex":1,"items":[],"stars":1},
+       {"apiName":"DA_Leona19","boardIndex":2,"items":[],"stars":2},
+       {"apiName":"DA_Galio19","boardIndex":4,"items":[],"stars":2},
+       {"apiName":"DA_DrMundo19","boardIndex":5,"items":["DA_WarmogsArmor","DA_DragonsClaw","DA_BrambleVest"],"stars":1},
+       {"apiName":"DA_Jax19","boardIndex":14,"items":[],"stars":2},
+       {"apiName":"DA_Nunu19","boardIndex":19,"items":["DA_Morellonomicon","DA_IonicSpark","DA_AdaptiveHelm"],"stars":1},
+       {"apiName":"DA_Smeech19","boardIndex":20,"items":["DA_Bloodthirster","DA_TitansResolve","DA_Deathblade"],"stars":1},
+       {"apiName":"DA_Bard19","boardIndex":21,"items":[],"stars":2},
+       {"apiName":"DA_Zeri19","boardIndex":27,"items":["DA_SpearOfShojin","DA_InfinityEdge","DA_LastWhisper"],"stars":1}],
+     "earlyComp":[
+       {"apiName":"DA_Neeko19","items":[],"stars":2},
+       {"apiName":"DA_Swain19","items":[],"stars":2},
+       {"apiName":"DA_Sett19","items":[],"stars":2},
+       {"apiName":"DA_Lucian19","items":[],"stars":2}],
+     "augments":["DA_CarveAPath","DA_LuxurySubscription","DA_BirthdayReunion","DA_BirthdayPresent","DA_LateGameSpecialist","DA_LateGameScaling","DA_DuoQueue","DA_LevelUp"],
+     "augmentTypes":["ECON","ITEMS","COMBAT"],
+     "route":[
+       {"level":4,"stage":"2-3","units":["DA_Neeko19","DA_Swain19","DA_Sett19","DA_Lucian19"]},
+       {"level":6,"stage":"3-2","units":["DA_Neeko19","DA_Swain19","DA_Galio19","DA_Lucian19","DA_Lillia19","DA_KSante19"]},
+       {"level":8,"stage":"4-1","units":["DA_Neeko19","DA_Swain19","DA_Galio19","DA_Lucian19","DA_Lillia19","DA_KSante19","DA_Jinx19","DA_Mel19"],"unlock":["DA_Jinx19"]},
+       {"level":9,"stage":"5-2","leave":30,"units":["DA_DrMundo19","DA_Galio19","DA_Leona19","DA_Zeri19","DA_Smeech19","DA_Jax19","DA_Rell19","DA_Nunu19","DA_Bard19"],"unlock":["DA_Smeech19"]}],
+     "augmentsTip":"This comp wins on level 9, so gold and levels come first: economy augments, then items. It needs health left in stage 4 to get there.",
+     "tips":[
+       {"stage":"Stage 2","tip":"Play Neeko, Swain, Sett and Lucian on level 4 and win. Swain, Galio, Lucian and K'Sante are the early units to keep."},
+       {"stage":"Stage 3","tip":"Level to 6 at 3-1 or 3-2 and add Galio, Lillia and K'Sante. Keep winning and keep your gold: nothing on this board stays to the end except Galio."},
+       {"stage":"Stage 4","tip":"Level to 8 at 4-1 or 4-2 with Jinx and Mel, then to 9 between 5-2 and 6-1 with gold left to roll. On 9, Dr. Mundo, Galio, Leona, Zeri and Smeech always play; the other four are Jax, Rell, Nunu and Bard, or K'Sante, Mel, Swain and Bard. Nine active traits unlock Smeech. Rell can be Garen or Vi."}]},
 
     {"id":"qf-renegade-qiyana","set":19,"title":"Renegade Qiyana","label":"Recent pick","tier":"","style":"2-Cost Reroll","difficulty":"","compSlug":"","displayIndex":890,
      "source":"A Chinese guide for 19.1c: the board, stars, level route and Qiyana's items are the guide's; the other items and the augments are TFT Academy's for its Renegade Reroll comp, which plays the same eight units.",
@@ -48,6 +84,13 @@
      "augments":["DA_CarveAPath","DA_MarksmanApprentice","DA_Swordsmith","DA_SwordOverflow","DA_TradeSector","DA_SoloPlate","DA_Renegade19_HighRolling","DA_19_RenegadeCrown"],
      "augmentTypes":["ITEMS","ECON","COMBAT"],
      "levelUp":{"stars":2,"health":45,"until":7,"adds":"Graves at 7","rollDown":4},
+     "route":[
+       {"level":3,"stage":"2-1","units":["DA_Qiyana19","DA_Lillia19","DA_Kennen19"],"unlock":["DA_Evelynn19"]},
+       {"level":4,"stage":"2-3","units":["DA_Qiyana19","DA_Lillia19","DA_Kennen19","DA_Evelynn19"]},
+       {"level":5,"stage":"2-5","units":["DA_Qiyana19","DA_Lillia19","DA_Kennen19","DA_Evelynn19","DA_Ekko19"]},
+       {"level":6,"stage":"3-2","units":["DA_Qiyana19","DA_KSante19","DA_Kennen19","DA_Evelynn19","DA_Ekko19","DA_Gragas19"]},
+       {"level":7,"when":"after Qiyana 3 and Gragas 3","units":["DA_Qiyana19","DA_KSante19","DA_Kennen19","DA_Evelynn19","DA_Ekko19","DA_Gragas19","DA_Graves19"]},
+       {"level":8,"when":"after Evelynn 3","units":["DA_Qiyana19","DA_KSante19","DA_Kennen19","DA_Evelynn19","DA_Ekko19","DA_Gragas19","DA_Graves19","DA_Aurora19"]}],
      "augmentsTip":"Worth playing from a True Damage opener, a lot of early Qiyanas, or a Renegade augment. Qiyana needs her three items before anyone else gets one.",
      "tips":[
        {"stage":"Stage 2","tip":"Start Qiyana, Lillia and Kennen, add Evelynn at level 4 and Ekko at level 5. With a True Damage opener, lose on purpose first; with any other opener, win to keep your health."},
@@ -75,6 +118,14 @@
        {"apiName":"DA_Karthus19","items":[],"stars":2}],
      "augments":["DA_GildedSteel","DA_BodyguardTraining","DA_Ascension","DA_FocusedFire","DA_CyberneticImplants_Gold","DA_ThatsThatEspresso","DA_BuriedTreasuresIII","DA_CheatCode"],
      "augmentTypes":["ECON","ITEMS","COMBAT"],
+     "route":[
+       {"level":3,"stage":"2-1","units":["DA_Gnar19","DA_Olaf19","DA_Taric19"]},
+       {"level":4,"stage":"2-3","units":["DA_Gnar19","DA_Olaf19","DA_Annie19","DA_Karthus19"],"unlock":["DA_Samira19"]},
+       {"level":5,"stage":"2-5","units":["DA_Gnar19","DA_Olaf19","DA_Annie19","DA_Karthus19","DA_Samira19"]},
+       {"level":6,"stage":"3-2","units":["DA_Gnar19","DA_Olaf19","DA_Annie19","DA_Karthus19","DA_Samira19","DA_Draven19"]},
+       {"level":7,"stage":"3-5","units":["DA_Gnar19","DA_Olaf19","DA_Taric19","DA_Vayne19","DA_Annie19","DA_Zac19","DA_Pyke19"],"unlock":["DA_Zac19","DA_Vayne19","DA_Pyke19"]},
+       {"level":8,"stage":"4-1","units":["DA_Gnar19","DA_Olaf19","DA_Taric19","DA_Vayne19","DA_Yorick19","DA_Zac19","DA_Pyke19","DA_Graves19"]},
+       {"level":9,"stage":"5-2","units":["DA_Gnar19","DA_Olaf19","DA_Taric19","DA_Vayne19","DA_Yorick19","DA_Zac19","DA_Pyke19","DA_Graves19","DA_TwistedFate19"]}],
      "augmentsTip":"Worth playing from a Guinsoo's Rageblade on Gnar with a win streak, or with an economy augment. Two carries: Vayne's items first, then Graves'.",
      "tips":[
        {"stage":"Stage 2","tip":"Start Gnar, Olaf and Taric and win. At level 4 play Gnar, Olaf, Annie and Karthus; add Samira at 5 and Draven at 6 (3-1 or 3-2)."},
